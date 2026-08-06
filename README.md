@@ -1,7 +1,7 @@
 # Job Market Analytics Pipeline
 
 An automated data pipeline that scrapes 100+ daily job postings from the RemoteOK API, filters and cleans the data using custom validation logic,
-extracts tech skills from job descriptions using keyword parsing, stores everything in a normalized 4-table SQLite database, 
+extracts tech skills from job descriptions using keyword parsing, stores everything in a 4-table SQLite database, 
 and answers analytical questions about the data job market using SQL JOIN queries.
 
 # What makes this different from a basic project
